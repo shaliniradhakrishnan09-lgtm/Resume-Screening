@@ -1,0 +1,12 @@
+flask
+pandas
+numpy
+scikit-learn
+joblib
+python-docx
+pdfplumber
+sentence-transformers
+langdetect
+pdfminer.six
+openai
+
